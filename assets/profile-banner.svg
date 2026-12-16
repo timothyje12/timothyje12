@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
+  <title id="title">Elontj — Python, Data and Automation</title>
+  <desc id="description">A navy banner with turquoise accents, clean typography, and a geometric network.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1526"/>
+      <stop offset="1" stop-color="#172d42"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54dfc5"/>
+      <stop offset="1" stop-color="#70b9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="20" fill="url(#background)"/>
+  <path d="M800 0V330 M900 0V330 M1000 0V330 M1100 0V330 M740 65H1200 M740 165H1200 M740 265H1200" fill="none" stroke="#98b5cd" stroke-opacity="0.075"/>
+  <circle cx="1060" cy="165" r="122" fill="none" stroke="#70b9ff" stroke-opacity="0.12"/>
+  <circle cx="1060" cy="165" r="86" fill="none" stroke="#70b9ff" stroke-opacity="0.16"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.8">
+    <path d="M825 224L901 165L980 200L1060 109L1143 150"/>
+    <path d="M901 165L952 89L1060 109L1105 238L980 200" stroke-opacity="0.35"/>
+  </g>
+  <g fill="#69dfd0" stroke="#122239" stroke-width="5">
+    <circle cx="825" cy="224" r="7"/>
+    <circle cx="901" cy="165" r="9"/>
+    <circle cx="980" cy="200" r="7"/>
+    <circle cx="1060" cy="109" r="10"/>
+    <circle cx="1143" cy="150" r="7"/>
+    <circle cx="952" cy="89" r="6"/>
+    <circle cx="1105" cy="238" r="6"/>
+  </g>
+  <rect x="64" y="68" width="46" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="156" fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Elontj</text>
+  <text x="67" y="204" fill="#73dfd0" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" letter-spacing="4">PYTHON / DATA / AUTOMATION</text>
+  <text x="67" y="252" fill="#aebfd1" font-family="Segoe UI,Arial,sans-serif" font-size="19">Building useful tools. Learning through projects.</text>
+</svg>
