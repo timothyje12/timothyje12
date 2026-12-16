@@ -1,12 +1,33 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Elontj — Python, Data and Automation" width="100%">
+  <img src="assets/profile-banner-data-science.png" alt="Timothy Jjengo — Data Science and Analytics" width="100%">
 </p>
 
 <p align="center">
-  <strong>Practical software. Thoughtful experiments. Continuous improvement.</strong>
+  <strong>Turning data into insights, decisions and useful tools.</strong>
 </p>
 
-I’m building with Python, exploring machine learning, and turning ideas into useful tools. My interests connect data analysis, automation, and systematic trading research.
+I’m **Timothy Jjengo**. My focus is **data science, analytics and business intelligence**, bringing together Python, Power BI and machine learning to understand data and communicate findings clearly.
+
+I’m interested in the full data workflow: defining a useful question, preparing reliable data, exploring patterns, evaluating models, and presenting results that support informed decisions.
+
+### Skills and tools
+
+| Area | Skills and tools |
+| :--- | :--- |
+| Business intelligence | **Power BI** · Data visualization · Dashboards · Reporting |
+| Programming and analysis | **Python** · pandas · NumPy |
+| Machine learning | scikit-learn · LightGBM · Feature engineering · Model evaluation |
+| Development and automation | Git · YAML · API integrations · Repeatable workflows |
+
+### Data science and analytics focus
+
+- **Data preparation:** cleaning, validation, transformation, and feature engineering.
+- **Exploratory analysis:** distributions, relationships, trends, and anomalies.
+- **Statistics:** descriptive analysis, meaningful baselines, uncertainty, and careful interpretation.
+- **Business intelligence:** Power BI dashboards, KPI reporting, visual storytelling, and communicating insights.
+- **Machine learning:** predictive modelling, regression, classification, clustering, and time-series forecasting.
+- **Data workflows:** repeatable analysis, automated reporting, reproducible experiments, and integration with useful applications.
+- **Responsible analytics:** data quality, privacy, transparent assumptions, and honest reporting.
 
 ### Currently building
 
@@ -19,18 +40,9 @@ I’m building with Python, exploring machine learning, and turning ideas into u
 
 *In development and demo testing. Trading performance has not been validated.*
 
-### Tools I’m working with
-
-| Area | Tools |
-| :--- | :--- |
-| Development | Python · Git · YAML |
-| Data analysis | pandas · NumPy |
-| Machine learning | scikit-learn · LightGBM |
-| Integrations | MetaTrader 5 · Telegram Bot API |
-
 ### How I work
 
-I value clear architecture, useful documentation, and tests that check real behaviour. I keep experimental results separate from claims about what a system can reliably do.
+I value clear questions, reliable data, useful documentation, and results that can be checked. I aim to make analysis understandable as well as reproducible, and to choose methods that fit the problem.
 
 ---
 
